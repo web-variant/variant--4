@@ -1,0 +1,454 @@
+@font-face {
+	font-family: 'Streetwear';
+	src: url('../fonts/Streetwear.woff') format('woff2');
+}
+
+/* Общие стили */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: Roboto, sans-serif;
+	line-height: 1.6;
+	background-color: #f2f2f2;
+}
+
+/* Контейнер */
+.container {
+	max-width: 990px;
+	margin: 0 auto;
+	padding: 0 15px;
+}
+
+/* Хедер */
+.header {
+	background-color: #fff;
+}
+
+/* Первая секция: Соцсети и авторизация */
+.header__top {
+	background-color: #f8f8f8;
+	padding: 10px 0;
+}
+
+.header__top .container {
+	display: flex;
+	justify-content: flex-end;
+	align-items: center;
+}
+
+.header__auth {
+	display: flex;
+	align-items: center;
+}
+
+.header__socials {
+	display: flex;
+	gap: 15px;
+	margin-right: 25px;
+}
+
+.header__social-link {
+	color: #666;
+	text-decoration: none;
+	font-size: 14px;
+}
+
+.header__social-link:hover {
+	color: #e07b39;
+}
+
+.header__auth-link {
+	color: #666;
+	text-decoration: none;
+	font-size: 14px;
+}
+
+.header__auth-link:hover {
+	color: #e07b39;
+}
+
+.header__auth-divider {
+	color: #666;
+	font-size: 14px;
+	margin: 0 10px;
+}
+
+/* Вторая секция: Логотип  */
+.header__middle {
+	padding: 20px 0;
+}
+
+.header__middle .container {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	position: relative;
+}
+
+.header__logo {
+	position: absolute;
+	left: 50%;
+	transform: translateX(-50%);
+}
+
+.header__logo-img {
+	width: 300px;
+	height: 40px;
+}
+
+.header__search {
+	margin-left: auto; /* Прижимаем поиск к правому краю */
+}
+
+.header__search-form {
+	display: flex;
+	align-items: center;
+	width: 200px;
+	height: 40px;
+	border: 1px solid #ccc;
+	border-radius: 30px;
+}
+
+.header__search-icon {
+	width: 20px;
+	height: 20px;
+	margin: 0 10px;
+	opacity: 0.4;
+}
+
+.header__search-input {
+	border: none;
+	outline: none;
+	width: 60%;
+	font-size: 16px;
+	color: #333;
+}
+
+.header__search-input::placeholder {
+	color: #999;
+}
+
+/* Третья секция: Меню и корзина */
+.header__bottom {
+	padding: 15px 0;
+}
+
+.header__bottom .container {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.header__nav-list {
+	display: flex;
+	list-style: none;
+	gap: 30px;
+}
+
+.header__nav-link {
+	color: #333;
+	text-decoration: none;
+	font-size: 16px;
+}
+
+.header__nav-link:hover {
+	color: #e07b39;
+}
+
+.header__cart {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.header__cart-icon {
+	width: 24px;
+	height: 24px;
+}
+
+.header__cart-text {
+	color: #333;
+	font-size: 16px;
+}
+
+/* Линия */
+.header__line {
+	width: 100%;
+	height: 2px;
+	background-color: #f2f2f2;
+	margin-top: 10px;
+}
+
+/* Секция с преимуществами */
+.benefits {
+	padding: 30px 0;
+	background-color: #fff;
+}
+
+.benefits__list {
+	display: flex;
+	justify-content: space-between;
+	gap: 20px;
+}
+
+.benefits__item {
+	display: flex;
+	align-items: center;
+	gap: 15px;
+}
+
+.benefits__text {
+	font-size: 16px;
+	color: #333;
+}
+
+/* Баннер */
+.banner {
+	position: relative;
+}
+
+.banner__image {
+	position: absolute;
+	top: 0;
+	left: 0;
+	padding-inline: 30px;
+	height: 510px;
+	z-index: 1;
+}
+
+.banner__image-bg {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.banner .container {
+	display: flex;
+	justify-content: flex-end; /* Прижимаем контент вправо */
+	align-items: center;
+	position: relative;
+	z-index: 2;
+	height: 510px;
+}
+
+.banner__content {
+	width: 50%;
+	text-align: center;
+	z-index: 100;
+}
+
+.banner__title {
+	font-size: 48px;
+	font-family: 'Streetwear';
+	font-weight: 500;
+}
+
+.banner__title-black {
+	color: #000;
+}
+
+.banner__title-orange {
+	color: #fc6f56;
+}
+
+.banner__line {
+	width: 75%;
+	height: 2px;
+	background-color: #dededc;
+	margin: 10px auto;
+}
+
+.banner__text {
+	font-size: 18px;
+	color: #333;
+}
+
+.banner__button {
+	padding: 10px 30px;
+	background-color: transparent;
+	border: 1px solid #000;
+	color: #000;
+	border-radius: 30px;
+	font-size: 16px;
+	cursor: pointer;
+	margin-top: 20px;
+	font-weight: 700;
+	z-index: 5;
+}
+.banner__button:hover {
+	background-color: #fc6f56;
+	border: 1px solid #fc6f56;
+	color: #fff;
+}
+
+.banner__arrow {
+	margin-left: 5px;
+}
+
+/* Секция товаров */
+.products {
+	padding: 25px 0;
+}
+
+.products__title {
+	font-size: 18px;
+	font-weight: normal;
+	margin-bottom: 30px;
+	color: #333;
+}
+
+.products__list {
+	display: flex;
+	justify-content: space-between;
+	gap: 20px;
+}
+
+.products__item {
+	width: 23%; /* 4 колонки */
+	text-align: center;
+}
+
+.products__item-title {
+	font-size: 18px;
+	color: #333;
+	margin-bottom: 15px;
+}
+
+.products__item-image {
+	width: 100%;
+	height: auto;
+	margin-bottom: 15px;
+}
+
+.products__item-details {
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+}
+
+.products__item-price {
+	font-size: 16px;
+	color: #333;
+}
+
+.products__item-button {
+	padding: 5px 15px;
+	background-color: transparent;
+	color: #000;
+	border: 1px solid #000;
+	border-radius: 30px;
+	font-size: 14px;
+	cursor: pointer;
+	font-weight: 700;
+}
+
+.products__item-button:hover {
+	background-color: #fc6f56;
+	border: 1px solid #fc6f56;
+	color: #fff;
+}
+
+/* Конец секции товаров */
+
+.footer__line {
+	width: 100%;
+	height: 30px;
+	background-color: #fff;
+	margin-top: 10px;
+}
+
+/* Подвал */
+.footer__top {
+	padding: 70px 0 50px;
+	background-color: #f2f2f2;
+}
+
+.footer__top-list {
+	display: flex;
+	justify-content: space-between;
+	gap: 20px;
+}
+
+.footer__top-item {
+	width: 23%;
+}
+
+.footer__top-title {
+	font-size: 13px;
+	color: #000;
+	margin-bottom: 15px;
+}
+
+.footer__top-links {
+	list-style: none;
+}
+
+.footer__top-link {
+	color: #4c4c4c;
+	text-decoration: none;
+	font-size: 13px;
+	display: block;
+	margin-bottom: 10px;
+}
+
+.footer__top-link:hover {
+	color: #fc6f56;
+}
+
+.footer__top-text {
+	font-size: 14px;
+	color: #4c4c4c;
+}
+
+.footer__top-testimonial {
+	display: flex;
+	align-items: flex-start;
+	margin-bottom: 15px;
+}
+
+.footer__top-quote {
+	margin-right: 10px;
+}
+
+.footer__bottom {
+	padding: 20px 0;
+}
+
+.footer__bottom-content {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	position: relative;
+}
+
+.footer__bottom-text {
+	font-size: 14px;
+	color: #333;
+	position: absolute;
+	left: 50%;
+	transform: translateX(-50%);
+}
+
+.footer__bottom-socials {
+	display: flex;
+	gap: 15px;
+	margin-left: auto;
+}
+
+.footer__bottom-social-link {
+	color: #666;
+	text-decoration: none;
+	opacity: 0.4;
+}
+
+.footer__bottom-social-link:hover {
+	color: #fc6f56;
+}
+
+/* Конец подвала */
+
+/* Конец подвала */

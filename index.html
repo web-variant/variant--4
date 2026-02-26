@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Document</title>
+		<link rel="stylesheet" href="css/reset.css" />
+		<link rel="stylesheet" href="css/styles.css" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+			rel="stylesheet"
+		/>
+	</head>
+	<body>
+		<header class="header">
+			<!-- Первая секция: Соцсети, Login | Register -->
+			<div class="header__top">
+				<div class="container">
+					<div class="header__socials">
+						<a href="#" class="header__social-link">
+							<img src="images/fb.png" alt="" />
+						</a>
+						<a href="#" class="header__social-link">
+							<img src="images/twitter.png" alt="" />
+						</a>
+						<a href="#" class="header__social-link">
+							<img src="images/insta.png" alt="" />
+						</a>
+					</div>
+					<div class="header__auth">
+						<a href="#" class="header__auth-link">Login</a>
+						<span class="header__auth-divider">|</span>
+						<a href="#" class="header__auth-link">Register</a>
+					</div>
+				</div>
+			</div>
+
+			<!-- Вторая секция: Логотип и поиск -->
+			<div class="header__middle">
+				<div class="container">
+					<div class="header__logo">
+						<a href="#" class="header__logo-link">
+							<img
+								src="images/logo.png"
+								alt="Логотип"
+								class="header__logo-img"
+							/>
+						</a>
+					</div>
+					<div class="header__search">
+						<form class="header__search-form">
+							<img
+								src="images/search-icon.png"
+								alt="Поиск"
+								class="header__search-icon"
+							/>
+							<input
+								type="text"
+								class="header__search-input"
+								placeholder="Search"
+							/>
+						</form>
+					</div>
+				</div>
+			</div>
+
+			<!-- Третья секция: Меню и корзина -->
+			<div class="header__bottom">
+				<div class="container">
+					<nav class="header__nav">
+						<ul class="header__nav-list">
+							<li class="header__nav-item">
+								<a href="#" class="header__nav-link">Home</a>
+							</li>
+							<li class="header__nav-item">
+								<a href="#" class="header__nav-link">Christmas</a>
+							</li>
+							<li class="header__nav-item">
+								<a href="#" class="header__nav-link">Season’s Best</a>
+							</li>
+							<li class="header__nav-item">
+								<a href="#" class="header__nav-link">Wedding</a>
+							</li>
+							<li class="header__nav-item">
+								<a href="#" class="header__nav-link">By Occasion</a>
+							</li>
+							<li class="header__nav-item">
+								<a href="#" class="header__nav-link">By Types</a>
+							</li>
+							<li class="header__nav-item">
+								<a href="#" class="header__nav-link">By Prices</a>
+							</li>
+						</ul>
+					</nav>
+					<div class="header__cart">
+						<img
+							src="images/cart-icon.png"
+							alt="Корзина"
+							class="header__cart-icon"
+						/>
+						<span class="header__cart-text">Cart (0)</span>
+					</div>
+				</div>
+			</div>
+
+			<!-- Линия на всю ширину -->
+
+			<div class="header__line"></div>
+		</header>
+
+		<section class="benefits">
+			<div class="container">
+				<div class="benefits__list">
+					<div class="benefits__item">
+						<img
+							src="images/secure-icon.png"
+							alt="Secure"
+							class="benefits__icon"
+						/>
+						<span class="benefits__text">100% Secure & PCI Compliance</span>
+					</div>
+					<div class="benefits__item">
+						<img
+							src="images/delivery-icon.png"
+							alt="Delivery"
+							class="benefits__icon"
+						/>
+						<span class="benefits__text"
+							>Order by 2PM for Same day delivery</span
+						>
+					</div>
+					<div class="benefits__item">
+						<img
+							src="images/satisfaction-icon.png"
+							alt="Satisfaction"
+							class="benefits__icon"
+						/>
+						<span class="benefits__text">100% Satisfaction Guaranteed</span>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Баннер -->
+		<section class="banner">
+			<div class="container">
+				<div class="banner__image">
+					<img
+						src="images/banner-flower.png"
+						alt="Цветы"
+						class="banner__image-bg"
+					/>
+				</div>
+				<div class="banner__content">
+					<h1 class="banner__title">
+						<span class="banner__title-black">Order</span>
+						<span class="banner__title-orange">Flowers</span>
+					</h1>
+					<div class="banner__line"></div>
+					<p class="banner__text">100% Moneyback Guarantee</p>
+					<div class="banner__line"></div>
+					<button class="banner__button btn">
+						Shop Now
+						<span class="banner__arrow">></span>
+					</button>
+				</div>
+			</div>
+		</section>
+		<!-- Конец баннера -->
+
+		<!-- Секция Featured Products -->
+		<section class="products">
+			<div class="container">
+				<h2 class="products__title">Featured Products</h2>
+				<div class="products__list">
+					<div class="products__item">
+						<h3 class="products__item-title">Item Name</h3>
+						<img
+							src="images/product1.png"
+							alt="Product"
+							class="products__item-image"
+						/>
+						<div class="products__item-details">
+							<span class="products__item-price">$28.50</span>
+							<button class="products__item-button">Order Now</button>
+						</div>
+					</div>
+					<div class="products__item">
+						<h3 class="products__item-title">Item Name</h3>
+						<img
+							src="images/product1.png"
+							alt="Product"
+							class="products__item-image"
+						/>
+						<div class="products__item-details">
+							<span class="products__item-price">$28.50</span>
+							<button class="products__item-button">Order Now</button>
+						</div>
+					</div>
+					<div class="products__item">
+						<h3 class="products__item-title">Item Name</h3>
+						<img
+							src="images/product1.png"
+							alt="Product"
+							class="products__item-image"
+						/>
+						<div class="products__item-details">
+							<span class="products__item-price">$28.50</span>
+							<button class="products__item-button">Order Now</button>
+						</div>
+					</div>
+					<div class="products__item">
+						<h3 class="products__item-title">Item Name</h3>
+						<img
+							src="images/product1.png"
+							alt="Product"
+							class="products__item-image"
+						/>
+						<div class="products__item-details">
+							<span class="products__item-price">$28.50</span>
+							<button class="products__item-button">Order Now</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- Конец секции Featured Products -->
+
+		<!-- Секция New Arrivals -->
+		<section class="products">
+			<div class="container">
+				<h2 class="products__title">New Arrivals</h2>
+				<div class="products__list">
+					<div class="products__item">
+						<h3 class="products__item-title">Item Name</h3>
+						<img
+							src="images/product1.png"
+							alt="Product"
+							class="products__item-image"
+						/>
+						<div class="products__item-details">
+							<span class="products__item-price">$28.50</span>
+							<button class="products__item-button">Order Now</button>
+						</div>
+					</div>
+					<div class="products__item">
+						<h3 class="products__item-title">Item Name</h3>
+						<img
+							src="images/product1.png"
+							alt="Product"
+							class="products__item-image"
+						/>
+						<div class="products__item-details">
+							<span class="products__item-price">$28.50</span>
+							<button class="products__item-button">Order Now</button>
+						</div>
+					</div>
+					<div class="products__item">
+						<h3 class="products__item-title">Item Name</h3>
+						<img
+							src="images/product1.png"
+							alt="Product"
+							class="products__item-image"
+						/>
+						<div class="products__item-details">
+							<span class="products__item-price">$28.50</span>
+							<button class="products__item-button">Order Now</button>
+						</div>
+					</div>
+					<div class="products__item">
+						<h3 class="products__item-title">Item Name</h3>
+						<img
+							src="images/product1.png"
+							alt="Product"
+							class="products__item-image"
+						/>
+						<div class="products__item-details">
+							<span class="products__item-price">$28.50</span>
+							<button class="products__item-button">Order Now</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- Конец секции New Arrivals -->
+
+		<!-- Секция Most Popular -->
+		<section class="products">
+			<div class="container">
+				<h2 class="products__title">Most Popular</h2>
+				<div class="products__list">
+					<div class="products__item">
+						<h3 class="products__item-title">Item Name</h3>
+						<img
+							src="images/product1.png"
+							alt="Product"
+							class="products__item-image"
+						/>
+						<div class="products__item-details">
+							<span class="products__item-price">$28.50</span>
+							<button class="products__item-button">Order Now</button>
+						</div>
+					</div>
+					<div class="products__item">
+						<h3 class="products__item-title">Item Name</h3>
+						<img
+							src="images/product1.png"
+							alt="Product"
+							class="products__item-image"
+						/>
+						<div class="products__item-details">
+							<span class="products__item-price">$28.50</span>
+							<button class="products__item-button">Order Now</button>
+						</div>
+					</div>
+					<div class="products__item">
+						<h3 class="products__item-title">Item Name</h3>
+						<img
+							src="images/product1.png"
+							alt="Product"
+							class="products__item-image"
+						/>
+						<div class="products__item-details">
+							<span class="products__item-price">$28.50</span>
+							<button class="products__item-button">Order Now</button>
+						</div>
+					</div>
+					<div class="products__item">
+						<h3 class="products__item-title">Item Name</h3>
+						<img
+							src="images/product1.png"
+							alt="Product"
+							class="products__item-image"
+						/>
+						<div class="products__item-details">
+							<span class="products__item-price">$28.50</span>
+							<button class="products__item-button">Order Now</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- Конец секции Most Popular -->
+
+		<div class="footer__line"></div>
+
+		<!-- Подвал -->
+		<footer class="footer">
+			<!-- Верхняя секция подвала -->
+			<div class="footer__top">
+				<div class="container">
+					<div class="footer__top-list">
+						<div class="footer__top-item">
+							<h3 class="footer__top-title">Links</h3>
+							<ul class="footer__top-links">
+								<li><a href="#" class="footer__top-link">About Us</a></li>
+								<li><a href="#" class="footer__top-link">Contact Us</a></li>
+								<li>
+									<a href="#" class="footer__top-link">Delivery Policy</a>
+								</li>
+								<li>
+									<a href="#" class="footer__top-link"
+										>100% Satisfaction Guaranteed</a
+									>
+								</li>
+								<li><a href="#" class="footer__top-link">Privacy Policy</a></li>
+								<li>
+									<a href="#" class="footer__top-link">Security Policy</a>
+								</li>
+								<li>
+									<a href="#" class="footer__top-link">Terms and Conditions</a>
+								</li>
+								<li><a href="#" class="footer__top-link">Testimonials</a></li>
+								<li><a href="#" class="footer__top-link">FAQ</a></li>
+							</ul>
+						</div>
+						<div class="footer__top-item">
+							<h3 class="footer__top-title">Useful Information</h3>
+							<ul class="footer__top-links">
+								<li>
+									<a href="#" class="footer__top-link">Caring for flowers</a>
+								</li>
+								<li>
+									<a href="#" class="footer__top-link">Caring for plants</a>
+								</li>
+								<li><a href="#" class="footer__top-link">Flower Meaning</a></li>
+								<li>
+									<a href="#" class="footer__top-link">How to choose flowers</a>
+								</li>
+								<li><a href="#" class="footer__top-link">Message Ideas</a></li>
+							</ul>
+						</div>
+						<div class="footer__top-item">
+							<h3 class="footer__top-title">Stay Connected</h3>
+							<p class="footer__top-text">
+								Join our email list for exclusive news and deals
+							</p>
+						</div>
+						<div class="footer__top-item">
+							<h3 class="footer__top-title">Testimonials</h3>
+							<div class="footer__top-testimonial">
+								<img
+									src="images/quote-icon.png"
+									alt="Quote"
+									class="footer__top-quote"
+								/>
+								<p class="footer__top-text">
+									Lorem Ipsum is simply dummy text the printing and typesetting
+									industry. Lorem Ipsum has been the industry's standard dummy
+									text ever
+								</p>
+							</div>
+							<div class="footer__top-testimonial">
+								<img
+									src="images/quote-icon.png"
+									alt="Quote"
+									class="footer__top-quote"
+								/>
+								<p class="footer__top-text">
+									Lorem Ipsum is simply dummy text the printing and typesetting
+									industry. Lorem Ipsum has been the industry
+								</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<!-- Нижняя секция подвала -->
+			<div class="footer__bottom" style="background-color: #ffffff">
+				<div class="container">
+					<div class="footer__bottom-content">
+						<span class="footer__bottom-text">© 2020 flowershop.com</span>
+						<div class="footer__bottom-socials">
+							<a href="#" class="footer__bottom-social-link">
+								<img src="images/fb.png" alt="" />
+							</a>
+							<a href="#" class="footer__bottom-social-link">
+								<img src="images/twitter.png" alt="" />
+							</a>
+							<a href="#" class="footer__bottom-social-link">
+								<img src="images/insta.png" alt="" />
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+		<!-- Конец подвала -->
+		<script src="js/main.js"></script>
+	</body>
+</html>
